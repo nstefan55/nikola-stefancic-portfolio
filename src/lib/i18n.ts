@@ -123,13 +123,14 @@ const CONTRACTY = {
 
 // Shared skill items (language-neutral); only group titles are translated.
 const SKILL_ITEMS = {
-  languages: ["JavaScript", "TypeScript", "PHP"],
+  languages: ["JavaScript", "TypeScript", "Python"],
   frameworks: ["React", "Next.js", "Tailwind CSS", "Bootstrap"],
   backend: ["Node.js", "Express", "REST API"],
   databases: ["PostgreSQL", "MongoDB", "MySQL"],
   orm: ["Prisma", "Mongoose", "Redis"],
-  devops: ["Git", "GitHub Actions", "Vercel", "Claude Code", "Docker", "Postman", "Nginx"],
+  devops: ["Git", "GitHub Actions", "Vercel", "Postman"],
   CMS: ["WordPress", "Elementor"],
+  AI: ["Claude Code", "Gemini"],
 };
 
 export const dictionaries: Record<Lang, Dictionary> = {
@@ -177,6 +178,7 @@ export const dictionaries: Record<Lang, Dictionary> = {
         { title: "ORM & Caching", items: SKILL_ITEMS.orm },
         { title: "DevOps & Tools", items: SKILL_ITEMS.devops },
         { title: "CMS & Build Tools", items: SKILL_ITEMS.CMS },
+        { title: "LLM & Other", items: SKILL_ITEMS.AI },
       ],
     },
     projects: {
